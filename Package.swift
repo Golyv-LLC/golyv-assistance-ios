@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GolyvAssistance",
-            url: "https://github.com/Golyv-LLC/golyv-assistance-ios/releases/download/1.0.0-rc.1/GolyvAssistance-1.0.0-rc.1.xcframework.zip",
-            checksum: "d41847bd3f91225dfdf060ec1211f3dea341346fbf272e3c11f701b11a4f214e"
+            url: "https://github.com/Golyv-LLC/golyv-assistance-ios/releases/download/1.0.0/GolyvAssistance-1.0.0.xcframework.zip",
+            checksum: "ad4e60019d5f8640c0665fb4f14cd3bc30af7ff01bde50e91cd45ba9288046f9"
         ),
     ]
 )

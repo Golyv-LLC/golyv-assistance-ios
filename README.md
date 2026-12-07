@@ -6,7 +6,7 @@ Chat screens for Golyv restaurant apps: a chatbot, and live chat with the restau
 
 1. In Xcode: File → Add Package Dependencies.
 2. Enter `https://github.com/Golyv-LLC/golyv-assistance-ios`.
-3. Set the rule to Exact Version `1.0.0-rc.1`.
+3. Set the rule to Exact Version `1.0.0`.
 4. Add `GolyvAssistance` to your app target.
 
 It needs iOS 18.2 or later and Xcode 27.2 or later. No token is needed.
